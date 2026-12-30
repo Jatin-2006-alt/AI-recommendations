@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-29T18:39:00.812757+00:00",
+  "output_root": "data/phases",
+  "files": [
+    "data/phases/phase_00_foundation/project_index.json",
+    "data/phases/phase_01_ingest_catalog/catalog_summary.json",
+    "data/phases/phase_01_ingest_catalog/cities_sorted.json",
+    "data/phases/phase_01_ingest_catalog/cost_bands_sorted.json",
+    "data/phases/phase_01_ingest_catalog/cuisines_sorted.json",
+    "data/phases/phase_01_ingest_catalog/neighborhoods_sorted.json",
+    "data/phases/phase_01_ingest_catalog/quality_report.json",
+    "data/phases/phase_02_retrieval/retrieval_config.json",
+    "data/phases/phase_03_llm_integration/llm_contract.json",
+    "data/phases/phase_04_recommendation_engine/response_contract.json",
+    "data/phases/phase_05_ui/display_fields.json",
+    "data/phases/phase_06_hardening_deploy/api_routes_sorted.json",
+    "data/phases/phase_07_enhancements_backlog/backlog_sorted.json"
+  ]
+}

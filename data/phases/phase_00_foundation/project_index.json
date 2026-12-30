@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-29T18:39:00.793986+00:00",
+  "project": "restaurant-recommender",
+  "phases": [
+    "00_foundation",
+    "01_ingest_catalog",
+    "02_retrieval",
+    "03_llm_integration",
+    "04_recommendation_engine",
+    "05_ui",
+    "06_hardening_deploy",
+    "07_enhancements_backlog"
+  ]
+}

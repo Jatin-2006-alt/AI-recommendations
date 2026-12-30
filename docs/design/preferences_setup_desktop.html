@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preferences Setup (Desktop) — ZestTable</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F7A4C',
+        'on-success': '#FFFFFF',
+        'warning': '#B25E09',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#B7122A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DB313F',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#A03E40',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8585',
+        'light-on-secondary-container': '#741D22',
+        'light-tertiary': '#006762',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00837C',
+        'light-on-tertiary-container': '#F3FFFD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271717',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F0D3D2',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E8',
+        'light-surface-container-high': '#FFE1E0',
+        'light-surface-container-highest': '#F9DCDA',
+        'light-on-surface': '#271717',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E4BEBC',
+        'light-inverse-surface': '#3E2C2B',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3B1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#FF535A',
+        'dark-on-primary-container': '#230002',
+        'dark-secondary': '#FFB3B1',
+        'dark-on-secondary': '#620F16',
+        'dark-secondary-container': '#81272A',
+        'dark-on-secondary-container': '#FF9997',
+        'dark-tertiary': '#71D7CF',
+        'dark-on-tertiary': '#003734',
+        'dark-tertiary-container': '#32A099',
+        'dark-on-tertiary-container': '#000E0C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E0F0F',
+        'dark-on-background': '#F9DCDA',
+        'dark-surface': '#1E0F0F',
+        'dark-surface-dim': '#1E0F0F',
+        'dark-surface-bright': '#473534',
+        'dark-surface-container-lowest': '#180A0A',
+        'dark-surface-container-low': '#271717',
+        'dark-surface-container': '#2C1B1B',
+        'dark-surface-container-high': '#372625',
+        'dark-surface-container-highest': '#423030',
+        'dark-on-surface': '#F9DCDA',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E4BEBC',
+        'dark-outline': '#AB8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#F9DCDA',
+        'dark-inverse-on-surface': '#3E2C2B',
+        'dark-inverse-primary': '#BB162C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Desktop Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg h-16 flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">ZestTable</span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-body text-label-sm">Step 1 of 2 · Preferences</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Setup -->
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Column: Setup Controls (8 cols) -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+        <section class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance">
+            Find restaurants that fit your taste and budget
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Pick your dining mode, neighborhood, and spend for two so we only show places you will actually want to visit or order from.
+          </p>
+        </section>
+
+        <!-- Dining Mode & Locality Card -->
+        <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">1. Dining mode</h2>
+            <div class="grid grid-cols-3 gap-gutter-md" role="radiogroup" aria-label="Dining mode">
+              <button type="button" onclick="selectMode(this)" class="mode-btn rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-sm text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">table_restaurant</span>
+                <div class="text-left">
+                  <span data-design-text-token="title-md" class="block font-body text-title-md">Dine-in</span>
+                  <span data-design-text-token="label-sm" class="block font-body text-label-sm text-light-on-surface-variant">Tables &amp; ambiance</span>
+                </div>
+              </button>
+              <button type="button" onclick="selectMode(this)" class="mode-btn rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-sm text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">delivery_dining</span>
+                <div class="text-left">
+                  <span data-design-text-token="title-md" class="block font-body text-title-md">Delivery</span>
+                  <span data-design-text-token="label-sm" class="block font-body text-label-sm text-light-on-surface-variant">Fast doorstep arrival</span>
+                </div>
+              </button>
+              <button type="button" onclick="selectMode(this)" class="mode-btn rounded-md bg-light-surface-container-low border-2 border-light-primary p-gutter-md flex items-center gap-gutter-sm text-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">verified</span>
+                <div class="text-left">
+                  <span data-design-text-token="title-md" class="block font-body text-title-md">Both</span>
+                  <span data-design-text-token="label-sm" class="block font-body text-label-sm text-light-on-surface-variant">Dine-in &amp; delivery</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">2. Locality</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-primary absolute left-3.5 pointer-events-none">location_on</span>
+                <input type="search" value="Indiranagar, Bengaluru" placeholder="Search Indiranagar, Koramangala, Bandra..." class="w-full pl-11 pr-gutter-md py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+            </label>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-body text-label-lg">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                <span data-design-text-token="label-lg">Indiranagar</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">Koramangala</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">MG Road</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">HSR Layout</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Budget -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <div class="flex items-baseline justify-between">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">3. Budget for two</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">Selected: ₹500 – ₹1,200</span>
+            </div>
+            <div class="grid grid-cols-4 gap-gutter-sm">
+              <button type="button" onclick="selectBudget(this)" class="budget-btn rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 text-left flex flex-col gap-0.5">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">Under ₹500</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Quick &amp; casual</span>
+              </button>
+              <button type="button" onclick="selectBudget(this)" class="budget-btn rounded-md bg-light-surface-container-low border-2 border-light-primary p-3 text-left flex flex-col gap-0.5">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary tabular-nums">₹500 – ₹1,200</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Everyday dining</span>
+              </button>
+              <button type="button" onclick="selectBudget(this)" class="budget-btn rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 text-left flex flex-col gap-0.5">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹1,200 – ₹2,500</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Date &amp; groups</span>
+              </button>
+              <button type="button" onclick="selectBudget(this)" class="budget-btn rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-3 text-left flex flex-col gap-0.5">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹2,500+</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Fine dining</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Preferences -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">4. Cuisines &amp; preferences</h2>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-body text-label-lg">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                <span data-design-text-token="label-lg">North Indian</span>
+              </button>
+              <button type="button" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-body text-label-lg">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                <span data-design-text-token="label-lg">Italian</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">Pan-Asian</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">South Indian</span>
+              </button>
+              <button type="button" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span data-design-text-token="label-lg">Continental</span>
+              </button>
+              <button type="button" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span class="material-symbols-outlined text-[18px] text-light-tertiary" aria-hidden="true">eco</span>
+                <span data-design-text-token="label-lg">Pure Veg</span>
+              </button>
+              <button type="button" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" aria-pressed="false" onclick="toggleChip(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+                <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">deck</span>
+                <span data-design-text-token="label-lg">Outdoor Seating</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Live Match Summary & CTA (4 cols) -->
+      <aside class="lg:col-span-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md sticky top-24">
+        <header class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Your shortlist</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Updated live as you refine preferences.</p>
+        </header>
+
+        <dl class="flex flex-col gap-gutter-sm py-gutter-md border-y border-light-outline-variant">
+          <div class="flex items-center justify-between">
+            <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mode</dt>
+            <dd data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Dine-in &amp; Delivery</dd>
+          </div>
+          <div class="flex items-center justify-between">
+            <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Locality</dt>
+            <dd data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Indiranagar</dd>
+          </div>
+          <div class="flex items-center justify-between">
+            <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Budget</dt>
+            <dd data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary tabular-nums">₹500 – ₹1,200</dd>
+          </div>
+          <div class="flex items-center justify-between">
+            <dt data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cuisines</dt>
+            <dd data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">North Indian, Italian</dd>
+          </div>
+        </dl>
+
+        <div class="flex items-center gap-gutter-sm text-light-tertiary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg tabular-nums">18 matching restaurants ready</span>
+        </div>
+
+        <a href="../recommended-restaurants-desktop/RecommendedRestaurantsDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Show restaurants</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    function toggleChip(el) {
+      const pressed = el.getAttribute('aria-pressed') === 'true';
+      el.setAttribute('aria-pressed', String(!pressed));
+      if (!pressed) {
+        el.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+        el.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+      } else {
+        el.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+        el.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+      }
+    }
+    function selectMode(el) {
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.classList.remove('bg-light-surface-container-low', 'border-2', 'border-light-primary', 'text-light-primary');
+        btn.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      });
+      el.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      el.classList.add('bg-light-surface-container-low', 'border-2', 'border-light-primary', 'text-light-primary');
+    }
+    function selectBudget(el) {
+      document.querySelectorAll('.budget-btn').forEach(btn => {
+        btn.classList.remove('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+        btn.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant');
+      });
+      el.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant');
+      el.classList.add('bg-light-surface-container-low', 'border-2', 'border-light-primary');
+    }
+  </script>
+
+
+</body></html>

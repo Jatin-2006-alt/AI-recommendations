@@ -1,0 +1,21 @@
+{
+  "provider": "google_gemini",
+  "env_vars": [
+    "GEMINI_API_KEY",
+    "GEMINI_MODEL",
+    "GEMINI_TEMPERATURE",
+    "GEMINI_MAX_OUTPUT_TOKENS"
+  ],
+  "default_model": "gemini-3.8-flash",
+  "response_schema": {
+    "summary": "string",
+    "rankings": [
+      {
+        "restaurant_id": "int",
+        "rank": "int",
+        "explanation": "string"
+      }
+    ]
+  },
+  "grounding": "shortlist_ids_only"
+}

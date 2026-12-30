@@ -1,0 +1,14 @@
+[
+  {
+    "band": "low",
+    "count": 4792
+  },
+  {
+    "band": "medium",
+    "count": 3590
+  },
+  {
+    "band": "high",
+    "count": 3260
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "RecommendationResponse": [
+    "request_id",
+    "mode",
+    "summary",
+    "items",
+    "warnings",
+    "filters_applied",
+    "empty",
+    "empty_message",
+    "cache_hit",
+    "latency_ms",
+    "model",
+    "dataset_version",
+    "shortlist_size",
+    "token_estimate"
+  ],
+  "modes": [
+    "gemini",
+    "filter_only"
+  ],
+  "cache": {
+    "path": "data/llm_cache.db",
+    "ttl_seconds_default": 86400
+  }
+}

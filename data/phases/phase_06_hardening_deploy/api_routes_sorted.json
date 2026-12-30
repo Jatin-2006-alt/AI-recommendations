@@ -1,0 +1,34 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/",
+      "purpose": "service index"
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "purpose": "liveness"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/meta/cities",
+      "purpose": "city dropdown"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/meta/cuisines",
+      "purpose": "cuisine dropdown"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/recommend",
+      "purpose": "recommendations"
+    }
+  ],
+  "deploy": [
+    "docker compose up --build",
+    "scripts/run_api.py",
+    "scripts/run_ui.py"
+  ]
+}

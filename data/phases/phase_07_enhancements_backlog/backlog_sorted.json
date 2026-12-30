@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "E1",
+      "title": "Semantic search (FAISS / hybrid retrieval)"
+    },
+    {
+      "id": "E2",
+      "title": "Personalization / click history re-rank"
+    },
+    {
+      "id": "E3",
+      "title": "Multi-city trip planning"
+    },
+    {
+      "id": "E4",
+      "title": "Cost control (small model rank, large model summary)"
+    },
+    {
+      "id": "E5",
+      "title": "Offline evaluation golden set + rubric"
+    }
+  ]
+}

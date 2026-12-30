@@ -1,0 +1,20 @@
+{
+  "required_fields": [
+    "name",
+    "cuisines_display",
+    "rating",
+    "estimated_cost_for_two",
+    "explanation"
+  ],
+  "extra_fields": [
+    "rank",
+    "neighborhood",
+    "summary",
+    "url"
+  ],
+  "ui_entry": "app/streamlit_app.py",
+  "urls": {
+    "ui": "http://localhost:8501",
+    "api_docs": "http://127.0.0.1:8000/docs"
+  }
+}

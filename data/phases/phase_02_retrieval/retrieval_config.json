@@ -1,0 +1,42 @@
+{
+  "shortlist_k_default": 40,
+  "score_weights": {
+    "rating": 0.45,
+    "votes": 0.25,
+    "cuisine": 0.2,
+    "keywords": 0.1
+  },
+  "fallback_ladder": [
+    "strict_filters",
+    "widen_budget_bands",
+    "relax_cuisine_all_to_any",
+    "lower_min_rating_by_0_5_floor_3_0",
+    "drop_cuisine_filter"
+  ],
+  "sample_queries": [
+    {
+      "city": "Bangalore",
+      "budget": "medium",
+      "cuisines": [
+        "Italian"
+      ],
+      "min_rating": 4.0
+    },
+    {
+      "city": "Bengaluru",
+      "budget": "high",
+      "cuisines": [
+        "Chinese"
+      ],
+      "min_rating": 4.2
+    },
+    {
+      "city": "Bangalore",
+      "budget": "low",
+      "cuisines": [
+        "South Indian"
+      ],
+      "min_rating": 3.8
+    }
+  ]
+}

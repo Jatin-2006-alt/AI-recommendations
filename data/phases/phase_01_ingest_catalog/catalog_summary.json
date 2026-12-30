@@ -1,0 +1,60 @@
+{
+  "snapshot_version": "v1",
+  "restaurants_total": 11680,
+  "cities_total": 1,
+  "cuisines_total": 105,
+  "dataset_meta": {
+    "snapshot_version": "v1",
+    "restaurant_count": "11680",
+    "cuisine_count": "105",
+    "usable_pct": "95.91",
+    "parquet_path": "C:\\Users\\Jatin Singh\\Desktop\\Docs\\restaurant-recommender\\data\\snapshots\\v1\\raw.parquet"
+  },
+  "quality_report": {
+    "snapshot_version": "v1",
+    "total_rows": 12178,
+    "usable_rows": 11680,
+    "usable_pct": 95.91,
+    "distinct_cities": 1,
+    "distinct_cuisines": 106,
+    "null_rates_pct": {
+      "city": 3.74,
+      "rating": 24.04,
+      "cost_for_two": 0.61,
+      "cost_band": 0.61,
+      "neighborhood": 0.0
+    },
+    "top_cities": {
+      "Bangalore": 11723
+    },
+    "top_cuisines": {
+      "North Indian": 4938,
+      "Chinese": 3531,
+      "South Indian": 2336,
+      "Fast Food": 2023,
+      "Biryani": 1690,
+      "Desserts": 1223,
+      "Beverages": 1113,
+      "Continental": 948,
+      "Cafe": 729,
+      "Street Food": 718,
+      "Bakery": 684,
+      "Italian": 554,
+      "Andhra": 473,
+      "Ice Cream": 453,
+      "Pizza": 415,
+      "Burger": 390,
+      "Mughlai": 379,
+      "Seafood": 379,
+      "Rolls": 378,
+      "Kerala": 312
+    },
+    "cost_band_distribution": {
+      "low": 4996,
+      "medium": 3753,
+      "high": 3355,
+      "nan": 74
+    },
+    "meets_usable_threshold": true
+  }
+}

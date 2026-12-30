@@ -1,0 +1,370 @@
+[
+  {
+    "neighborhood": "Whitefield",
+    "restaurant_count": 793
+  },
+  {
+    "neighborhood": "Electronic City",
+    "restaurant_count": 687
+  },
+  {
+    "neighborhood": "HSR",
+    "restaurant_count": 664
+  },
+  {
+    "neighborhood": "BTM",
+    "restaurant_count": 639
+  },
+  {
+    "neighborhood": "Marathahalli",
+    "restaurant_count": 638
+  },
+  {
+    "neighborhood": "Indiranagar",
+    "restaurant_count": 517
+  },
+  {
+    "neighborhood": "JP Nagar",
+    "restaurant_count": 486
+  },
+  {
+    "neighborhood": "Bannerghatta Road",
+    "restaurant_count": 431
+  },
+  {
+    "neighborhood": "Jayanagar",
+    "restaurant_count": 348
+  },
+  {
+    "neighborhood": "Sarjapur Road",
+    "restaurant_count": 319
+  },
+  {
+    "neighborhood": "Bellandur",
+    "restaurant_count": 318
+  },
+  {
+    "neighborhood": "New BEL Road",
+    "restaurant_count": 292
+  },
+  {
+    "neighborhood": "Banashankari",
+    "restaurant_count": 279
+  },
+  {
+    "neighborhood": "Koramangala 5th Block",
+    "restaurant_count": 256
+  },
+  {
+    "neighborhood": "Kalyan Nagar",
+    "restaurant_count": 235
+  },
+  {
+    "neighborhood": "Malleshwaram",
+    "restaurant_count": 226
+  },
+  {
+    "neighborhood": "Rajajinagar",
+    "restaurant_count": 225
+  },
+  {
+    "neighborhood": "Basavanagudi",
+    "restaurant_count": 201
+  },
+  {
+    "neighborhood": "Banaswadi",
+    "restaurant_count": 193
+  },
+  {
+    "neighborhood": "Frazer Town",
+    "restaurant_count": 185
+  },
+  {
+    "neighborhood": "Kammanahalli",
+    "restaurant_count": 177
+  },
+  {
+    "neighborhood": "Brookefield",
+    "restaurant_count": 168
+  },
+  {
+    "neighborhood": "Koramangala 1st Block",
+    "restaurant_count": 158
+  },
+  {
+    "neighborhood": "Koramangala 6th Block",
+    "restaurant_count": 149
+  },
+  {
+    "neighborhood": "Koramangala 7th Block",
+    "restaurant_count": 139
+  },
+  {
+    "neighborhood": "Old Airport Road",
+    "restaurant_count": 138
+  },
+  {
+    "neighborhood": "Koramangala 4th Block",
+    "restaurant_count": 128
+  },
+  {
+    "neighborhood": "Ulsoor",
+    "restaurant_count": 115
+  },
+  {
+    "neighborhood": "Brigade Road",
+    "restaurant_count": 114
+  },
+  {
+    "neighborhood": "Basaveshwara Nagar",
+    "restaurant_count": 102
+  },
+  {
+    "neighborhood": "Nagawara",
+    "restaurant_count": 102
+  },
+  {
+    "neighborhood": "Bommanahalli",
+    "restaurant_count": 93
+  },
+  {
+    "neighborhood": "Domlur",
+    "restaurant_count": 93
+  },
+  {
+    "neighborhood": "MG Road",
+    "restaurant_count": 93
+  },
+  {
+    "neighborhood": "Richmond Road",
+    "restaurant_count": 84
+  },
+  {
+    "neighborhood": "Majestic",
+    "restaurant_count": 82
+  },
+  {
+    "neighborhood": "Kumaraswamy Layout",
+    "restaurant_count": 81
+  },
+  {
+    "neighborhood": "Residency Road",
+    "restaurant_count": 79
+  },
+  {
+    "neighborhood": "Jeevan Bhima Nagar",
+    "restaurant_count": 77
+  },
+  {
+    "neighborhood": "Shanti Nagar",
+    "restaurant_count": 76
+  },
+  {
+    "neighborhood": "Thippasandra",
+    "restaurant_count": 69
+  },
+  {
+    "neighborhood": "Yeshwantpur",
+    "restaurant_count": 64
+  },
+  {
+    "neighborhood": "Ejipura",
+    "restaurant_count": 63
+  },
+  {
+    "neighborhood": "Hennur",
+    "restaurant_count": 63
+  },
+  {
+    "neighborhood": "Kaggadasapura",
+    "restaurant_count": 58
+  },
+  {
+    "neighborhood": "Seshadripuram",
+    "restaurant_count": 58
+  },
+  {
+    "neighborhood": "Lavelle Road",
+    "restaurant_count": 56
+  },
+  {
+    "neighborhood": "Vijay Nagar",
+    "restaurant_count": 56
+  },
+  {
+    "neighborhood": "Church Street",
+    "restaurant_count": 53
+  },
+  {
+    "neighborhood": "Vasanth Nagar",
+    "restaurant_count": 51
+  },
+  {
+    "neighborhood": "RT Nagar",
+    "restaurant_count": 50
+  },
+  {
+    "neighborhood": "Cunningham Road",
+    "restaurant_count": 48
+  },
+  {
+    "neighborhood": "Wilson Garden",
+    "restaurant_count": 48
+  },
+  {
+    "neighborhood": "Sanjay Nagar",
+    "restaurant_count": 46
+  },
+  {
+    "neighborhood": "Shivajinagar",
+    "restaurant_count": 45
+  },
+  {
+    "neighborhood": "CV Raman Nagar",
+    "restaurant_count": 44
+  },
+  {
+    "neighborhood": "City Market",
+    "restaurant_count": 44
+  },
+  {
+    "neighborhood": "Sahakara Nagar",
+    "restaurant_count": 44
+  },
+  {
+    "neighborhood": "Commercial Street",
+    "restaurant_count": 43
+  },
+  {
+    "neighborhood": "Koramangala 8th Block",
+    "restaurant_count": 42
+  },
+  {
+    "neighborhood": "HBR Layout",
+    "restaurant_count": 41
+  },
+  {
+    "neighborhood": "Varthur Main Road, Whitefield",
+    "restaurant_count": 39
+  },
+  {
+    "neighborhood": "St. Marks Road",
+    "restaurant_count": 35
+  },
+  {
+    "neighborhood": "ITPL Main Road, Whitefield",
+    "restaurant_count": 34
+  },
+  {
+    "neighborhood": "Sadashiv Nagar",
+    "restaurant_count": 32
+  },
+  {
+    "neighborhood": "Race Course Road",
+    "restaurant_count": 30
+  },
+  {
+    "neighborhood": "Koramangala 3rd Block",
+    "restaurant_count": 23
+  },
+  {
+    "neighborhood": "Magadi Road",
+    "restaurant_count": 22
+  },
+  {
+    "neighborhood": "Jalahalli",
+    "restaurant_count": 20
+  },
+  {
+    "neighborhood": "Rammurthy Nagar",
+    "restaurant_count": 18
+  },
+  {
+    "neighborhood": "Infantry Road",
+    "restaurant_count": 15
+  },
+  {
+    "neighborhood": "South Bangalore",
+    "restaurant_count": 15
+  },
+  {
+    "neighborhood": "Hosur Road",
+    "restaurant_count": 14
+  },
+  {
+    "neighborhood": "Mysore Road",
+    "restaurant_count": 13
+  },
+  {
+    "neighborhood": "Sankey Road",
+    "restaurant_count": 13
+  },
+  {
+    "neighborhood": "KR Puram",
+    "restaurant_count": 12
+  },
+  {
+    "neighborhood": "Uttarahalli",
+    "restaurant_count": 11
+  },
+  {
+    "neighborhood": "Kanakapura Road",
+    "restaurant_count": 10
+  },
+  {
+    "neighborhood": "Koramangala 2nd Block",
+    "restaurant_count": 10
+  },
+  {
+    "neighborhood": "Old Madras Road",
+    "restaurant_count": 9
+  },
+  {
+    "neighborhood": "East Bangalore",
+    "restaurant_count": 8
+  },
+  {
+    "neighborhood": "Hebbal",
+    "restaurant_count": 8
+  },
+  {
+    "neighborhood": "Nagarbhavi",
+    "restaurant_count": 4
+  },
+  {
+    "neighborhood": "North Bangalore",
+    "restaurant_count": 4
+  },
+  {
+    "neighborhood": "Yelahanka",
+    "restaurant_count": 4
+  },
+  {
+    "neighborhood": "Central Bangalore",
+    "restaurant_count": 2
+  },
+  {
+    "neighborhood": "Langford Town",
+    "restaurant_count": 2
+  },
+  {
+    "neighborhood": "Rajarajeshwari Nagar",
+    "restaurant_count": 2
+  },
+  {
+    "neighborhood": "West Bangalore",
+    "restaurant_count": 2
+  },
+  {
+    "neighborhood": "Jakkur",
+    "restaurant_count": 1
+  },
+  {
+    "neighborhood": "Kengeri",
+    "restaurant_count": 1
+  },
+  {
+    "neighborhood": "Peenya",
+    "restaurant_count": 1
+  }
+]

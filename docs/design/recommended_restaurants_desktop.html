@@ -1,0 +1,335 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommended Restaurants (Desktop) — ZestTable</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1F7A4C',
+        'on-success': '#FFFFFF',
+        'warning': '#B25E09',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#B7122A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DB313F',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#A03E40',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD8585',
+        'light-on-secondary-container': '#741D22',
+        'light-tertiary': '#006762',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00837C',
+        'light-on-tertiary-container': '#F3FFFD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#271717',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F0D3D2',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EF',
+        'light-surface-container': '#FFE9E8',
+        'light-surface-container-high': '#FFE1E0',
+        'light-surface-container-highest': '#F9DCDA',
+        'light-on-surface': '#271717',
+        'light-surface-variant': '#FFDAD8',
+        'light-on-surface-variant': '#5B403F',
+        'light-outline': '#8F6F6E',
+        'light-outline-variant': '#E4BEBC',
+        'light-inverse-surface': '#3E2C2B',
+        'light-inverse-on-surface': '#FFEDEB',
+        'light-inverse-primary': '#FFB3B1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B1',
+        'dark-on-primary': '#680011',
+        'dark-primary-container': '#FF535A',
+        'dark-on-primary-container': '#230002',
+        'dark-secondary': '#FFB3B1',
+        'dark-on-secondary': '#620F16',
+        'dark-secondary-container': '#81272A',
+        'dark-on-secondary-container': '#FF9997',
+        'dark-tertiary': '#71D7CF',
+        'dark-on-tertiary': '#003734',
+        'dark-tertiary-container': '#32A099',
+        'dark-on-tertiary-container': '#000E0C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1E0F0F',
+        'dark-on-background': '#F9DCDA',
+        'dark-surface': '#1E0F0F',
+        'dark-surface-dim': '#1E0F0F',
+        'dark-surface-bright': '#473534',
+        'dark-surface-container-lowest': '#180A0A',
+        'dark-surface-container-low': '#271717',
+        'dark-surface-container': '#2C1B1B',
+        'dark-surface-container-high': '#372625',
+        'dark-surface-container-highest': '#423030',
+        'dark-on-surface': '#F9DCDA',
+        'dark-surface-variant': '#5B403F',
+        'dark-on-surface-variant': '#E4BEBC',
+        'dark-outline': '#AB8987',
+        'dark-outline-variant': '#5B403F',
+        'dark-inverse-surface': '#F9DCDA',
+        'dark-inverse-on-surface': '#3E2C2B',
+        'dark-inverse-primary': '#BB162C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Desktop Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../preferences-setup-desktop/PreferencesSetupDesktop.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to preferences" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">ZestTable</span>
+          </div>
+          <span class="text-light-outline-variant">|</span>
+          <div class="flex items-center gap-1.5 text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Indiranagar, Bengaluru</span>
+          </div>
+        </div>
+
+        <a href="../preferences-setup-desktop/PreferencesSetupDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md bg-light-surface-container-low text-light-primary border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+          <span data-design-text-token="label-lg">Edit preferences</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Results Summary & Active Filters -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            Recommended restaurants in Indiranagar
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">
+            18 curated matches for ₹500 – ₹1,200 for two · Dine-in &amp; Delivery
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-body text-label-sm">
+            <span data-design-text-token="label-sm">North Indian</span>
+          </span>
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-body text-label-sm">
+            <span data-design-text-token="label-sm">Italian</span>
+          </span>
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-body text-label-sm">
+            <span data-design-text-token="label-sm">₹500 – ₹1,200</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Restaurant Cards Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- Card 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative h-52 bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAav7k54C81HQ4AGyyDmxhMENYxPopmHJ4pbWWpyTqaJ_eY99IaY5Gf7ZSyZ2_UmYFC0QELLnu4lTTqo-Qdi6OWo3PVIzAbx9gmh-Y56J-pPz3X4niePPBle4pZ5WCiU1I49d0rC0a25y4d5FOtfxx8UflFfpaY1d2lJ4io5u87Pz1HKO0UtXJYqZ6TZR2dm7XPOyRe8ZPfgiVh1J3mE3rU24jVg_kwbn9uH6a880gGhSxKZpeqxLWefhNvFrnmI0Y" alt="North Indian butter chicken and garlic naan at Saffron Courtyard" class="w-full h-full object-cover">
+            <span data-design-text-token="label-sm" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-body text-label-sm">
+              Flat 20% OFF
+            </span>
+            <span data-design-text-token="label-sm" class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">
+              Dine-in &amp; Delivery
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between gap-gutter-md flex-1">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Saffron Courtyard</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">North Indian, Mughlai · Indiranagar</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success text-on-success font-mono text-mono-sm tabular-nums shrink-0">
+                4.5 <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </header>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant text-light-on-surface-variant">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹950 for two</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">25–30 min · 1.4 km</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative h-52 bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlEUsUTcNbiKmffud-iXhEUHZxJ7rkOiz36tO18l_2GTKF6z95yPl4G2-Qw3MuBM-IlpJtQ03yJ60sM4Da5m5bNbCkAcExsZwj44fPiSpvOXANRhyIxU7XvadTv5aRgOG1sAx4H8mpZpE4VZfcOzh6n8hNTbsPTrdC-4R__9anDIog1MaqXZ2WWv1Y7VRM2h5_fNFsedDem-Y07JP7R4YHFl1sgbr5_N03jmCspVBZB40j1WnsQ5Wn8otNVDSV" alt="Wood-fired Neapolitan margherita pizza at Trattoria Verde" class="w-full h-full object-cover">
+            <span data-design-text-token="label-sm" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-body text-label-sm">
+              Free Dessert on Dine-in
+            </span>
+            <span data-design-text-token="label-sm" class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">
+              Dine-in &amp; Delivery
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between gap-gutter-md flex-1">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Trattoria Verde</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Italian, Wood-Fired Pizza · Indiranagar</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success text-on-success font-mono text-mono-sm tabular-nums shrink-0">
+                4.6 <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </header>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant text-light-on-surface-variant">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹1,150 for two</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">30–35 min · 1.8 km</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative h-52 bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBQ0oznvxVMJRYBKJfNcnJw9hV76NqGhtbMRvflx3IzhTsmp01B_VmnJq7A3R8-3iAbKtwzMNkYZ-lgdeEqpYUh3jRzV-svXEd5KOn58DJ4ToCwN1FW_LcSQ9Uls1eSm-gmrAj8rPJzJuRx3ynpZNPC6Q7XT-BOLtdm0CDAHsNvoQRpmH84SwmBYaSwsAaWq8Rd5XVZY5zayYj2hUZMBcWQbYnE-6rCIYZCmid9vSqxL71NdT16ayQBgOdQg" alt="Steamed dim sum and ramen at Koko Kitchen" class="w-full h-full object-cover">
+            <span data-design-text-token="label-sm" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-sm bg-light-tertiary text-light-on-tertiary font-body text-label-sm">
+              15% OFF Table Booking
+            </span>
+            <span data-design-text-token="label-sm" class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">
+              Dine-in &amp; Delivery
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between gap-gutter-md flex-1">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Koko Kitchen</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pan-Asian, Dim Sum · 100ft Rd, Indiranagar</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success text-on-success font-mono text-mono-sm tabular-nums shrink-0">
+                4.4 <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </header>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant text-light-on-surface-variant">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹1,050 for two</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">20–25 min · 0.9 km</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-state-change">
+          <div class="relative h-52 bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmQZqbyStYIfOHSQSwhw5owlMmC1bTnHwm7FLh-i57-lDvHlgfMwzeEIf-NBH_NwgM6qJAmgQfADezwtog0zXPqiJkOTJYgrM-RIWBDfSe4ix4gH-ixCM6pMtN8NbxV4QdK3lZGVMnaN9ffIGiGVHFQnzHyWh8rApORgbJFTZfEKZBu80z6Od9rvd2MeaIpPuuaDuYsPbLLzrNQsecvIJlBkzbiPPJscbg0nrbz1RJvrRwauEaDuAk45vhFA" alt="Crispy masala dosa and filter coffee at Coastal Spice" class="w-full h-full object-cover">
+            <span data-design-text-token="label-sm" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-sm bg-light-tertiary text-light-on-tertiary font-body text-label-sm">
+              Pure Veg · Top Value
+            </span>
+            <span data-design-text-token="label-sm" class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm">
+              Delivery &amp; Quick Dine
+            </span>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between gap-gutter-md flex-1">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Coastal Spice</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">South Indian, Coastal · Indiranagar</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success text-on-success font-mono text-mono-sm tabular-nums shrink-0">
+                4.3 <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </span>
+            </header>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant text-light-on-surface-variant">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface tabular-nums">₹550 for two</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">15–20 min · 0.6 km</span>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
