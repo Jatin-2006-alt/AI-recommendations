@@ -16,8 +16,7 @@ build/
 web/.env.local
 .streamlit/secrets.toml
 
-# Local data (regenerate via scripts/ingest.py)
-data/catalog.db
+# Local data (catalog.db is committed so Streamlit Cloud can boot without ingest)
 data/catalog.db-*
 data/llm_cache.db
 data/llm_cache.db-*

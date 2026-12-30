@@ -45,7 +45,7 @@ npm run dev
 1. Push `restaurant-recommender/` and set the main file to `app/streamlit_backend.py`.
 2. Python 3.12 (`runtime.txt`); dependencies from `requirements.txt`.
 3. In **Secrets**, paste values from `.streamlit/secrets.toml.example` and set `GEMINI_API_KEY`.
-4. First boot downloads the Hugging Face dump and writes `data/catalog.db`.
+4. Confirm `data/catalog.db` is in the GitHub repo (Streamlit Cloud has no local catalog otherwise).
 5. Confirm `https://<app>.streamlit.app/api/health` and `POST /api/v1/recommend`.
 6. Point the Vercel app at that origin with `NEXT_PUBLIC_API_BASE=https://<app>.streamlit.app`.
 

@@ -32,7 +32,11 @@ api = create_streamlit_api()
 
 @asynccontextmanager
 async def lifespan(_app: st.App):
-    ensure_catalog()
+    try:
+        ensure_catalog()
+    except Exception as exc:  # noqa: BLE001
+        # Keep the process up so /api/health can report the missing catalog.
+        print(f"Catalog bootstrap failed: {exc}")
     async with api.router.lifespan_context(api):
         yield
 

@@ -115,5 +115,14 @@ def ensure_catalog(*, force: bool = False) -> Path:
             return db_path
         db_path.parent.mkdir(parents=True, exist_ok=True)
         logger.info("Catalog missing at %s; running ingest", db_path)
-        run_ingest(db_path=db_path, force=force or not db_path.exists())
+        try:
+            run_ingest(db_path=db_path, force=force or not db_path.exists())
+        except Exception as exc:  # noqa: BLE001
+            raise FileNotFoundError(
+                f"Catalog DB not found at {db_path}, and automatic ingest failed: {exc}"
+            ) from exc
+        if not db_path.exists():
+            raise FileNotFoundError(
+                f"Catalog DB was not created at {db_path}. Run scripts/ingest.py first."
+            )
         return db_path

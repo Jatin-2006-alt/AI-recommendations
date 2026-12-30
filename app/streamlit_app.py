@@ -152,7 +152,13 @@ a.zomato-btn:hover {
 @st.cache_resource
 def get_repo() -> RestaurantRepository:
     ensure_catalog()
-    return RestaurantRepository()
+    repo = RestaurantRepository()
+    if not repo.db_path.exists():
+        raise FileNotFoundError(
+            f"Catalog DB not found at {repo.db_path}. "
+            "Commit data/catalog.db or run scripts/ingest.py."
+        )
+    return repo
 
 
 @st.cache_resource
@@ -364,13 +370,16 @@ def main() -> None:
 
     city = DEFAULT_CITY
     try:
-        cuisine_options = sorted(get_repo().list_cuisines(city=city))
-    except Exception:  # noqa: BLE001
-        cuisine_options = []
-    try:
-        locality_options = get_repo().list_localities(city=city)
-    except Exception:  # noqa: BLE001
-        locality_options = []
+        repo = get_repo()
+        cuisine_options = sorted(repo.list_cuisines(city=city))
+        locality_options = repo.list_localities(city=city)
+    except Exception as exc:  # noqa: BLE001
+        st.error(
+            "Restaurant catalog is unavailable on this host. "
+            "The deployed app needs data/catalog.db in the GitHub repo."
+        )
+        st.caption(str(exc))
+        return
 
     with st.sidebar:
         st.header("Your preferences")
